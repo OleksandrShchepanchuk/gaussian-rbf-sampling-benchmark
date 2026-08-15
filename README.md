@@ -1,5 +1,7 @@
 # Adaptive versus non-adaptive sampling for Gaussian-RBF surrogates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21959822.svg)](https://doi.org/10.5281/zenodo.21959822)
+
 This repository reproduces every number, table and figure of the paper below. It
 contains the sampling framework (nine design-of-experiments strategies on one
 weakly regularised Gaussian-RBF surrogate, five benchmark problems, seven
@@ -546,6 +548,11 @@ NRMSE difference of 1.8e-6.
   note    = {Manuscript submitted}
 }
 ```
+
+Every release of this repository is archived on Zenodo; the concept DOI
+[10.5281/zenodo.21959822](https://doi.org/10.5281/zenodo.21959822) always
+resolves to the latest archived version
+([10.5281/zenodo.21959823](https://doi.org/10.5281/zenodo.21959823) is v1.0.0).
 
 ## License
 

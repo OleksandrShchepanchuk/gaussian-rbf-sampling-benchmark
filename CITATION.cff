@@ -22,6 +22,11 @@ repository-code: >-
 license: MIT
 version: 1.0.0
 date-released: '2026-08-16'
+doi: 10.5281/zenodo.21959823
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21959822
+    description: Concept DOI resolving to the latest archived version.
 keywords:
   - surrogate modeling
   - radial basis functions
