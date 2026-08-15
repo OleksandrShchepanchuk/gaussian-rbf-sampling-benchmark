@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the frozen replicate-level records, please cite
+  the paper below.
+title: >-
+  gaussian-rbf-sampling-benchmark: adaptive versus non-adaptive sampling for
+  Gaussian-RBF surrogates
+type: software
+authors:
+  - family-names: Shchepanchuk
+    given-names: Oleksandr M.
+    affiliation: >-
+      Faculty of Applied Mathematics and Informatics, Ivan Franko National
+      University of Lviv
+  - family-names: Shcherbatyy
+    given-names: Mykhaylo V.
+    affiliation: >-
+      Faculty of Applied Mathematics and Informatics, Ivan Franko National
+      University of Lviv
+repository-code: >-
+  https://github.com/OleksandrShchepanchuk/gaussian-rbf-sampling-benchmark
+license: MIT
+version: 1.0.0
+date-released: '2026-08-16'
+keywords:
+  - surrogate modeling
+  - radial basis functions
+  - adaptive sampling
+  - design of experiments
+  - reproducible research
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Shchepanchuk
+      given-names: Oleksandr M.
+    - family-names: Shcherbatyy
+      given-names: Mykhaylo V.
+  title: >-
+    Adaptive versus non-adaptive sampling for Gaussian-RBF surrogates: a
+    replicated benchmark across analytical and differential-equation models
+  journal: Journal of Applied and Numerical Analysis
+  year: 2026
+  notes: Manuscript submitted.
