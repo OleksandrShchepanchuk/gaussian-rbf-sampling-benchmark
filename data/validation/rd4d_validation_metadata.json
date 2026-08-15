@@ -1,0 +1,54 @@
+{
+  "generator": "scipy.stats.qmc.Sobol",
+  "scramble": true,
+  "dimension": 4,
+  "size": 8192,
+  "log2_size": 13,
+  "validation_seed": 20260713,
+  "primary_validation_seed": 0,
+  "nested_prefix_sizes": [
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "space": "unit cube [0,1]^4 (mapped to physical via Problem.from_unit)",
+  "benchmark": {
+    "problem": "reaction_diffusion_v9",
+    "pde_nx": 81,
+    "param_indices": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "physical_bounds": [
+      [
+        -1.4,
+        -0.6
+      ],
+      [
+        0.15,
+        0.25
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        -0.7,
+        -0.3
+      ]
+    ],
+    "qois": [
+      "J",
+      "J2"
+    ]
+  },
+  "software": {
+    "python": "3.12.3",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3"
+  }
+}

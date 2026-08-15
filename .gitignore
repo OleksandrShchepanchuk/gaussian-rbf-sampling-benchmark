@@ -1,0 +1,12 @@
+# Everything the CLI produces
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Editors and platforms
+.DS_Store

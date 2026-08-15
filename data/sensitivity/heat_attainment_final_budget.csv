@@ -1,0 +1,25 @@
+problem,budget,method,display_method,threshold,n_attained,n_total,attainment_probability
+Heat,120,Random,Random,0.1,0,30,0.0
+Heat,120,Random,Random,0.12,0,30,0.0
+Heat,120,Random,Random,0.15,2,30,0.06666666666666667
+Heat,120,LHS,LHS,0.1,0,30,0.0
+Heat,120,LHS,LHS,0.12,0,30,0.0
+Heat,120,LHS,LHS,0.15,5,30,0.16666666666666666
+Heat,120,Halton,Halton,0.1,0,30,0.0
+Heat,120,Halton,Halton,0.12,0,30,0.0
+Heat,120,Halton,Halton,0.15,4,30,0.13333333333333333
+Heat,120,P-greedy,P-greedy,0.1,19,30,0.6333333333333333
+Heat,120,P-greedy,P-greedy,0.12,30,30,1.0
+Heat,120,P-greedy,P-greedy,0.15,30,30,1.0
+Heat,120,f-greedy,NN-LOO greedy proxy,0.1,0,30,0.0
+Heat,120,f-greedy,NN-LOO greedy proxy,0.12,6,30,0.2
+Heat,120,f-greedy,NN-LOO greedy proxy,0.15,14,30,0.4666666666666667
+Heat,120,β-greedy(β=0.5),β-NN-LOO/P proxy,0.1,24,30,0.8
+Heat,120,β-greedy(β=0.5),β-NN-LOO/P proxy,0.12,29,30,0.9666666666666667
+Heat,120,β-greedy(β=0.5),β-NN-LOO/P proxy,0.15,30,30,1.0
+Heat,120,MEPE,MEPE,0.1,23,30,0.7666666666666667
+Heat,120,MEPE,MEPE,0.12,29,30,0.9666666666666667
+Heat,120,MEPE,MEPE,0.15,30,30,1.0
+Heat,120,EIGF,EIGF,0.1,9,30,0.3
+Heat,120,EIGF,EIGF,0.12,25,30,0.8333333333333334
+Heat,120,EIGF,EIGF,0.15,30,30,1.0
